@@ -1,0 +1,527 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SavitriNanda Public School | Shankarpur</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f8ff;
+    color: #26344a;
+}
+
+/* TOP BAR */
+.topbar {
+    background: #082957;
+    color: white;
+    padding: 10px 5%;
+    text-align: center;
+    font-size: 13px;
+}
+
+/* HEADER */
+header {
+    background: white;
+    padding: 18px 5%;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+}
+
+.school-name h1 {
+    color: #103c78;
+    font-size: 23px;
+}
+
+.school-name p {
+    color: #c28b26;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+/* NAVIGATION */
+nav {
+    background: #103c78;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd36b;
+}
+
+/* HERO */
+.hero {
+    min-height: 390px;
+    background:
+    linear-gradient(rgba(5,25,55,.75),
+    rgba(5,25,55,.75)),
+    url("school.jpg");
+
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 40px 20px;
+}
+
+.hero h2 {
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #e5aa35;
+    color: #102d55;
+    padding: 13px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* GENERAL SECTIONS */
+section {
+    padding: 55px 7%;
+}
+
+.section-title {
+    text-align: center;
+    color: #103c78;
+    font-size: 27px;
+    margin-bottom: 30px;
+}
+
+.about {
+    text-align: center;
+    line-height: 1.9;
+}
+
+/* CARDS */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px 18px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 3px 15px rgba(0,0,0,.07);
+}
+
+.card h3 {
+    color: #103c78;
+    margin: 12px 0;
+}
+
+.card p {
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+.icon {
+    font-size: 38px;
+}
+
+/* ADMISSION */
+.admission {
+    background: #103c78;
+    color: white;
+    text-align: center;
+}
+
+.admission h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.price {
+    color: #ffd36b;
+    font-size: 35px;
+    font-weight: bold;
+    margin: 20px;
+}
+
+/* DIRECTOR */
+.director {
+    text-align: center;
+}
+
+.director-box {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    max-width: 450px;
+    margin: auto;
+    box-shadow: 0 3px 15px rgba(0,0,0,.07);
+}
+
+.director-box h3 {
+    color: #103c78;
+    margin: 12px;
+}
+
+/* TEACHERS */
+.teacher {
+    border-top: 4px solid #e5aa35;
+}
+
+/* CONTACT */
+.contact {
+    background: #eaf1fc;
+    text-align: center;
+    line-height: 2;
+}
+
+.contact a {
+    color: #103c78;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.contact a:hover {
+    color: #c28b26;
+    text-decoration: underline;
+}
+
+/* FOOTER */
+footer {
+    background: #082957;
+    color: white;
+    text-align: center;
+    padding: 25px 10px;
+    line-height: 1.8;
+}
+
+footer a {
+    color: #ffd36b;
+}
+
+/* MOBILE DESIGN */
+@media(max-width:600px) {
+    .school-name h1 {
+        font-size: 17px;
+    }
+
+    .logo {
+        width: 60px;
+        height: 60px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 330px;
+    }
+
+    .hero h2 {
+        font-size: 26px;
+    }
+
+    section {
+        padding: 40px 5%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+    ADMISSIONS OPEN | NURSERY TO CLASS 10
+</div>
+
+<!-- HEADER -->
+<header>
+
+    <img src="logo.png" class="logo" alt="School Logo">
+
+    <div class="school-name">
+        <h1>SAVITRINANDA PUBLIC SCHOOL</h1>
+        <p>LEARN TODAY, LEAD TOMORROW</p>
+    </div>
+
+</header>
+
+<!-- NAVIGATION -->
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#facilities">Facilities</a>
+    <a href="#teachers">Teachers</a>
+    <a href="#admission">Admission</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<!-- HERO -->
+<div class="hero" id="home">
+    <div>
+        <h2>Welcome to Our School</h2>
+        <p>Quality Education for a Bright Future</p>
+        <a href="#admission" class="btn">Apply for Admission</a>
+    </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about" class="about">
+
+    <h2 class="section-title">About Our School</h2>
+
+    <p>
+        Welcome to SavitriNanda Public School,
+        Main Road Shankarpur, Madhepura, Bihar.
+
+        We are committed to providing quality
+        education, discipline and overall
+        development of every student.
+
+        Our aim is to build confidence,
+        knowledge and a bright future.
+    </p>
+
+</section>
+
+<!-- FACILITIES -->
+<section id="facilities">
+
+    <h2 class="section-title">Our Facilities</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="icon">📚</div>
+            <h3>Smart Classes</h3>
+            <p>Modern and interactive learning.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">💻</div>
+            <h3>Computer Education</h3>
+            <p>Technology-based learning.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">📖</div>
+            <h3>Library</h3>
+            <p>Reading and learning resources.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">⚽</div>
+            <h3>Sports</h3>
+            <p>Physical activities and games.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🚌</div>
+            <h3>Safe Environment</h3>
+            <p>A caring and disciplined campus.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🍱</div>
+            <h3>Day Boarding</h3>
+            <p>Learning and care throughout the day.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ADMISSION -->
+<section class="admission" id="admission">
+
+    <h2>Admission Open</h2>
+
+    <p>Give Your Child a Bright Future</p>
+
+    <div class="price">₹12,000</div>
+
+    <p>Admission Charge</p>
+
+    <br>
+
+    <p>For Complete Fee Details</p>
+
+    <p><strong>Contact to Director</strong></p>
+
+    <br>
+
+    <a href="#contact" class="btn">Contact Now</a>
+
+</section>
+
+<!-- TEACHERS -->
+<section id="teachers">
+
+    <h2 class="section-title">Our Teachers</h2>
+
+    <div class="cards">
+
+        <div class="card teacher">
+            <div class="icon">👨‍🏫</div>
+            <h3>Rahul Sir</h3>
+            <p>Teacher</p>
+        </div>
+
+        <div class="card teacher">
+            <div class="icon">👨‍🏫</div>
+            <h3>Manish Sir</h3>
+            <p>Teacher</p>
+        </div>
+
+        <div class="card teacher">
+            <div class="icon">👩‍🏫</div>
+            <h3>Priyam Madam</h3>
+            <p>Teacher</p>
+        </div>
+
+        <div class="card teacher">
+            <div class="icon">👨‍🏫</div>
+            <h3>Ujjwal Sir</h3>
+            <p>Teacher</p>
+        </div>
+
+        <div class="card teacher">
+            <div class="icon">👨‍🏫</div>
+            <h3>Neeraj Sir</h3>
+            <p>Teacher</p>
+        </div>
+
+        <div class="card teacher">
+            <div class="icon">👨‍🏫</div>
+            <h3>Sachin Sir</h3>
+            <p>Teacher</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- DIRECTOR -->
+<section class="director">
+
+    <h2 class="section-title">Director's Message</h2>
+
+    <div class="director-box">
+
+        <div class="icon">👨‍💼</div>
+
+        <h3>Amod Kumar</h3>
+
+        <p>Founder & Director</p>
+
+        <p>
+            Our mission is to provide quality
+            education and create a bright
+            future for every child.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- UPDATED CONTACT SECTION -->
+<section class="contact" id="contact">
+
+    <h2 class="section-title">Contact Us</h2>
+
+    <p><strong>SAVITRINANDA PUBLIC SCHOOL</strong></p>
+
+    <p>Main Road, Shankarpur, Madhepura, Bihar</p>
+
+    <p>For Admission and Fee Details</p>
+
+    <p><strong>Contact to Director – Amod Kumar</strong></p>
+
+    <p>
+        <strong>Mobile:</strong>
+        <a href="tel:9955118544">9955118544</a>
+    </p>
+
+    <p>
+        <strong>WhatsApp:</strong>
+        <a href="https://wa.me/919955118544" target="_blank">
+            Chat on WhatsApp
+        </a>
+    </p>
+
+    <p>
+        <strong>Facebook:</strong>
+        <a href="https://www.facebook.com/share/1bcrb1wDMD/" target="_blank">
+            Visit Facebook Page
+        </a>
+    </p>
+
+    <p>
+        <strong>Email:</strong>
+        <a href="mailto:amodkumar9955118544@gmail.com">
+            amodkumar9955118544@gmail.com
+        </a>
+    </p>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+    <h3>SAVITRINANDA PUBLIC SCHOOL</h3>
+
+    <p>Main Road Shankarpur, Madhepura</p>
+
+    <p>© 2026 All Rights Reserved</p>
+
+    <p>Designed with ❤️ for Education</p>
+
+</footer>
+
+</body>
+</html>
